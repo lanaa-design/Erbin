@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المناسبات الثقافية العالمية</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="portal">
+        <div class="header">
+            <!-- <img src="logo.png" alt="شعار" class="logo"> -->
+            <div class="ministry-name">
+                وزارة الثقافة السورية
+            </div>
+            <!-- <button class="theme-btn"> 🌙 </button>
+            <select class="lang-select">
+                <option>العربية</option>
+                <option>English</option>
+            </select> -->
+        </div>
+
+        <div class="paper">
+            <h1 class="events-title">
+                المناسبات الثقافية العالمية
+            </h1>
+
+            <p class="events-subtitle">
+                أهم المناسبات والأيام العالمية الثقافية خلال أشهر السنة
+            </p>
+
+            <div class="search-section">
+
+                <input type="number" id="monthInput" class="month-search" min="1" max="12"
+                    placeholder="أدخل رقم الشهر (1 - 12)">
+
+                <button class="search-btn" onclick="searchMonth()">
+                    بحث
+                </button>
+            </div>
+            <p id="searchMessage" class="search-message"></p>
+
+            <!-- الشهر1 -->
+            <div class="month-card" id="month1">
+
+                <div class="month-header">
+                    كانون الثاني "يناير"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">1 كانون الثاني</span>
+                    <p>رأس السنة الميلادية - احتفال عالمي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">12 كانون الثاني</span>
+                    <p>رأس السنة الأمازيغية - مناسبة ثقافية وتراثية في شمال أفريقيا.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">14 كانون الثاني</span>
+                    <p> اليوم العالمي للمنطق باعتماد اليونسكو - واليوم العالمي للشكر </p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">27 كانون الثاني</span>
+                    <p>اليوم الدولي لإحياء ذكرى ضحايا الهولوكوست.</p>
+                </div>
+
+            </div>
+
+            <!-- شهر2 -->
+            <div class="month-card" id="month2">
+
+                <div class="month-header">
+                    شباط "فبراير"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">2 شباط</span>
+                    <p>اليوم العالمي للأخوة الإنسانية.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">4 شباط</span>
+                    <p>اليوم العالمي للسرطان.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">11 شباط</span>
+                    <p>اليوم العالمي للمرأة والفتاة في العلوم.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">13 شباط</span>
+                    <p>اليوم العالمي للإذاعة.</p>
+                </div>
+
+            </div>
+
+            <!-- شهر3 -->
+            <div class="month-card" id="month3">
+
+                <div class="month-header">
+                    آذار "مارس"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">8 آذار</span>
+                    <p>اليوم العالمي للمرأة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">14 آذار</span>
+                    <p>اليوم الدولي للرياضيات.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">19 آذار</span>
+                    <p>اليوم الدولي للتعلم الرقمي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">20 آذار</span>
+                    <p>اليوم الدولي للسعادة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">21 آذار</span>
+                    <p>عيد الأم.</p>
+                    <p>واليوم العالمي للقضاء على التمييز العنصري</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">22 آذار</span>
+                    <p>اليوم العالمي للمياه.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">27 آذار</span>
+                    <p>اليوم العالمي للمسرح.</p>
+                </div>
+
+            </div>
+
+            <!--شهر4 -->
+            <div class="month-card" id="month4">
+
+                <div class="month-header">
+                    نيسان "أبريل"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">4 نيسان</span>
+                    <p>اليوم العالمي للتوعية بخطر الألغام.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">6 نيسان</span>
+                    <p>اليوم الدولي للرياضة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">7 نيسان</span>
+                    <p>اليوم الصحة العالمي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">23 نيسان</span>
+                    <p>اليوم العالمي للكتاب وحقوق المؤلف.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">30 نيسان</span>
+                    <p>اليوم العالمي للجاز.</p>
+                </div>
+            </div>
+
+            <!--شهر5 -->
+            <div class="month-card" id="month5">
+
+                <div class="month-header">
+                    أيار "مايو"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">1 ايار</span>
+                    <p> اليوم العالمي للعمل - عيد العمال.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">3 ايار</span>
+                    <p>اليوم العالمي لحرية الثقافة.</p>
+                </div>
+
+
+                <div class="event-item">
+                    <span class="event-date">8 ايار</span>
+                    <p>اليوم العالمي للصليب الأحمر والهلال الأحمر.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">12 ايار</span>
+                    <p>اليوم العالمي للتمريض.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">15 ايار</span>
+                    <p>اليوم العالمي للأسرة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">16 ايار</span>
+                    <p>اليوم العالمي للعيش معاً في سلام</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">17 ايار</span>
+                    <p>اليوم العالمي للاتصالات ومجتمع المعلومات.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">20 ايار</span>
+                    <p>اليوم العالمي للنحل.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">21 ايار</span>
+                    <p> اليوم العالمي للتنوع الثقافي من أجل الحوار والتنمية.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">31 ايار</span>
+                    <p> اليوم العالمي للامتناع عن التدخين.</p>
+                </div>
+
+
+            </div>
+
+            <!--شهر6 -->
+            <div class="month-card" id="month6">
+
+                <div class="month-header">
+                    حزيران "يونيو"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">5 حزيران</span>
+                    <p> اليوم العالمي للبيئة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">17 حزيران</span>
+                    <p> اليوم العالمي لمكافحة التصحر والجفاف.</p>
+                </div>
+            </div>
+
+            <!--شهر7 -->
+            <div class="month-card" id="month7">
+
+                <div class="month-header">
+                    تموز "يوليو"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">26 تموز</span>
+                    <p> اليوم الدولي لحماية النظام البيئي لأشجار المانغروف.</p>
+                </div>
+
+            </div>
+
+
+            <!--شهر8  -->
+            <div class="month-card" id="month8">
+
+                <div class="month-header">
+                    آب "أغسطس"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">12 آب</span>
+                    <p> اليوم العالمي للشباب.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">19 آب</span>
+                    <p> اليوم العالمي للعمل الإنساني.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">23 آب</span>
+                    <p> اليوم الدولي لإحياء ذكرى تجارة الرقيق وإلغائها.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">25 آب</span>
+                    <p> ذكرى المولد النبوي.</p>
+                </div>
+
+            </div>
+
+
+
+            <!--شهر9 -->
+            <div class="month-card" id="month9">
+
+                <div class="month-header">
+                    أيلول "سبتمبر"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">8 أيلول</span>
+                    <p> اليوم العالمي لمحو الأمية.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">15 أيلول</span>
+                    <p> اليوم الدولي للديمقراطية.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">21 أيلول</span>
+                    <p> اليوم الدولي للسلام.</p>
+                </div>
+
+            </div>
+
+
+            <!--شهر10 -->
+            <div class="month-card" id="month10">
+
+                <div class="month-header">
+                    تشرين الأول "أكتوبر"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">5 تشرين الأول</span>
+                    <p> يوم المعلم العالمي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">6 تشرين الأول</span>
+                    <p> اليوم العالمي للتنوع الجيولوجي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">11 تشرين الأول</span>
+                    <p> اليوم العالمي للفتاة.</p>
+                </div>
+                <div class="event-item">
+                    <span class="event-date">17 تشرين الأول</span>
+                    <p> اليوم العالمي للتراث الثقافي غير المادي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">27 تشرين الأول</span>
+                    <p> اليوم العالمي للتراث السمعي البصري.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">29 تشرين الأول</span>
+                    <p> اليوم العالمي للبرمجة.</p>
+                </div>
+
+            </div>
+
+
+            <!--شهر11 -->
+            <div class="month-card" id="month11">
+
+                <div class="month-header">
+                    تشرين الثاني "نوفمبر"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">5 تشرين الثاني</span>
+                    <p> اليوم العالمي للتوعية بأمواج التسونامي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">6 تشرين الثاني</span>
+                    <p> اليوم الدولي لمناهضة العنف والتنمر في المدارس.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">10 تشرين الثاني</span>
+                    <p> اليوم العالمي للعلوم من أجل السلام والتنمية.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">16 تشرين الثاني</span>
+                    <p> اليوم الدولي للتسامح.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">18 تشرين الثاني</span>
+                    <p> اليوم العالمي للفن الإسلامي.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">25 تشرين الثاني</span>
+                    <p> اليوم الدولي للقضاء على العنف ضد المرأة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">26 تشرين الثاني</span>
+                    <p> اليوم العالمي لشجرة الزيتون.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">29 تشرين الثاني</span>
+                    <p> اليوم الدولي للتضامن مع الشعب الفلسطيني.</p>
+                </div>
+
+            </div>
+
+            <!--شهر12 -->
+            <div class="month-card" id="month12">
+
+                <div class="month-header">
+                    كانون الأول "ديسمبر"
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">1 كانون الأول</span>
+                    <p> اليوم العالمي للإيدز.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">3 كانون الأول</span>
+                    <p> اليوم الدولي للأشخاص ذوي الإعاقة.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">10 كانون الأول</span>
+                    <p> يوم حقوق الإنسان.</p>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-date">18 كانون الأول</span>
+                    <p> اليوم العالمي للغة العربية.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div> <!-- paper -->
+    <div class="bottom-footer">
+        <span>جميع حقوق النشر محفوظة © 2026</span>
+        <span>|</span>
+        <span>المحطة الثقافية في مدينة عربين</span>
+        <span>|</span>
+        <a href="https://www.facebook.com/share/1EqjPB1Z9X/" target="_blank">
+            Facebook
+        </a>
+    </div>
+
+
+    <script>
+        function searchMonth() {
+
+            const month = parseInt(document.getElementById("monthInput").value);
+            const message = document.getElementById("searchMessage");
+
+            // إزالة أي رسالة سابقة
+            message.textContent = "";
+
+            // التحقق من صحة الإدخال
+            if (isNaN(month) || month < 1 || month > 12) {
+                message.textContent = "⚠️ يرجى إدخال رقم شهر بين 1 و 12.";
+                return;
+            }
+
+            // الانتقال إلى الشهر المطلوب
+            const target = document.getElementById("month" + month);
+
+            if (target) {
+                target.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
+        }
+        document.getElementById("monthInput").addEventListener("keypress", function (event) {
+
+            if (event.key === "Enter") {
+                searchMonth();
+            }
+
+        });
+    </script>
+</body>
+
+</html>
